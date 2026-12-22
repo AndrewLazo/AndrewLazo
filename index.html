@@ -5,6 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mark Andrew Lazo — Software Developer, Video Editor & Designer</title>
 <meta name="description" content="Portfolio of Mark Andrew C. Lazo: C# / ASP.NET Core backend developer, video editor (shortform, highlights, montages) and poster designer.">
+<meta name="author" content="Mark Andrew C. Lazo">
+<meta name="theme-color" content="#0b0b0a">
+<link rel="canonical" href="https://andrewlazo.github.io/AndrewLazo/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mark Andrew Lazo">
+<meta property="og:url" content="https://andrewlazo.github.io/AndrewLazo/">
+<meta property="og:title" content="Mark Andrew Lazo — Software Developer, Video Editor & Designer">
+<meta property="og:description" content="C# / ASP.NET Core backend developer, video editor and poster designer. Selected edits, poster designs, experience and skills.">
+<meta property="og:image" content="https://andrewlazo.github.io/AndrewLazo/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mark Andrew Lazo — Software Developer, Video Editor & Designer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mark Andrew Lazo — Software Developer, Video Editor & Designer">
+<meta name="twitter:description" content="C# / ASP.NET Core backend developer, video editor and poster designer.">
+<meta name="twitter:image" content="https://andrewlazo.github.io/AndrewLazo/img/og-card.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mark Andrew C. Lazo","jobTitle":["Software Developer","Video Editor","Graphic Designer"],"url":"https://andrewlazo.github.io/AndrewLazo/","email":"mailto:Andrewlazo24@gmail.com","image":"https://andrewlazo.github.io/AndrewLazo/img/og-card.png","sameAs":["https://github.com/AndrewLazo","https://linkedin.com/in/AndrewLazo"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Access Computer College"},"knowsAbout":["C#","ASP.NET Core","Entity Framework Core","PostgreSQL","SQL Server","Video editing","Graphic design"],"address":{"@type":"PostalAddress","addressLocality":"Caloocan City","addressCountry":"PH"}}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -53,6 +74,12 @@ html{scrollbar-color:var(--accent) #0b0b0e;scrollbar-width:thin}
 @keyframes drift-c{from{transform:translate3d(0,0,0) scale(.95)}to{transform:translate3d(5vw,7vh,0) scale(1.1)}}
 .grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.05;mix-blend-mode:overlay;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- skip link ---------- */
+.skip{position:fixed;top:10px;left:10px;z-index:100;background:var(--accent);color:#141310;
+  padding:11px 18px;border-radius:4px;font-weight:700;text-decoration:none;font-size:15px;
+  transform:translateY(-180%);transition:transform .2s}
+.skip:focus{transform:none}
 
 /* ---------- nav ---------- */
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(13,13,16,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line);box-shadow:0 14px 34px -20px rgba(0,0,0,.95)}
@@ -194,13 +221,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="bg" aria-hidden="true"></div>
 <div class="orb a" aria-hidden="true"></div>
 <div class="orb b" aria-hidden="true"></div>
 <div class="orb c" aria-hidden="true"></div>
 <div class="grain" aria-hidden="true"></div>
 
-<nav><div class="wrap">
+<nav aria-label="Primary"><div class="wrap">
   <b>MAL<i>.</i></b>
   <a href="#videos">Videos</a>
   <a href="#work">Posters</a>
@@ -209,6 +237,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <a href="#contact" class="hire">Hire me</a>
 </div></nav>
 
+<main id="main">
 <header class="hero"><div class="wrap"><div>
   <span class="badge"><span class="dot"></span>Available for entry-level roles</span>
   <h1>Mark Andrew <span>Lazo</span></h1>
@@ -221,8 +250,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <a class="btn o" href="#experience">See my backend work</a>
   </div></div>
   <div class="hero-visual">
-    <img class="peek p1" src="img/poster-4.webp" alt="" aria-hidden="true">
-    <img class="peek p2" src="img/poster-10.webp" alt="" aria-hidden="true">
+    <img class="peek p1" src="img/poster-4.webp" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
+    <img class="peek p2" src="img/poster-10.webp" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
     <button class="vcard reel" data-src="videos/hyperx-tekken.mp4">
       <video src="videos/hyperx-tekken.mp4" preload="metadata" muted playsinline loop></video>
       <span class="play"><span></span></span>
@@ -298,14 +327,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <h2 class="rv">Poster designs</h2>
   <p class="sub rv">Grainy, high-contrast duotone layouts for albums, artists and ideas. Select a poster to view it full size.</p>
   <div class="grid" id="g">
-    <button class="card" style="--c:#e8261c" data-a="#e8261c"><img src="img/poster-4.webp" alt="Juice WRLD poster: All Girls Are the Same, red and black"><span>Juice WRLD</span></button>
-    <button class="card" style="--c:#6fa622" data-a="#7bbd2a"><img src="img/poster-5.webp" alt="Insomniac poster in green with eyes and a skull"><span>Insomniac</span></button>
-    <button class="card" style="--c:#2d7fa6" data-a="#3a8fb8"><img src="img/poster-6.webp" alt="The Weeknd After Hours tracklist poster in blue"><span>The Weeknd: After Hours</span></button>
-    <button class="card" style="--c:#e0679f" data-a="#e0679f"><img src="img/poster-7.webp" alt="No Love for a Sinner poster in pink"><span>No Love for a Sinner</span></button>
-    <button class="card" style="--c:#d98b0c" data-a="#e59a14"><img src="img/poster-8.webp" alt="The Eyes Chico They Never Lie poster in amber"><span>The Eyes</span></button>
-    <button class="card" style="--c:#e3b92a" data-a="#e3b92a"><img src="img/poster-9.webp" alt="Art poster in yellow with the Mona Lisa"><span>Art</span></button>
-    <button class="card" style="--c:#5fd47f" data-a="#5fd47f"><img src="img/poster-10.webp" alt="Billie Eilish Hit Me Hard and Soft tracklist poster in green"><span>Billie Eilish</span></button>
-    <button class="card" style="--c:#c98a1c" data-a="#d99a22"><img src="img/poster-11.webp" alt="Bruno Mars poster in gold"><span>Bruno Mars</span></button>
+    <button class="card" style="--c:#e8261c" data-a="#e8261c"><img src="img/poster-4.webp" alt="Juice WRLD poster: All Girls Are the Same, red and black" loading="lazy" decoding="async"><span>Juice WRLD</span></button>
+    <button class="card" style="--c:#6fa622" data-a="#7bbd2a"><img src="img/poster-5.webp" alt="Insomniac poster in green with eyes and a skull" loading="lazy" decoding="async"><span>Insomniac</span></button>
+    <button class="card" style="--c:#2d7fa6" data-a="#3a8fb8"><img src="img/poster-6.webp" alt="The Weeknd After Hours tracklist poster in blue" loading="lazy" decoding="async"><span>The Weeknd: After Hours</span></button>
+    <button class="card" style="--c:#e0679f" data-a="#e0679f"><img src="img/poster-7.webp" alt="No Love for a Sinner poster in pink" loading="lazy" decoding="async"><span>No Love for a Sinner</span></button>
+    <button class="card" style="--c:#d98b0c" data-a="#e59a14"><img src="img/poster-8.webp" alt="The Eyes Chico They Never Lie poster in amber" loading="lazy" decoding="async"><span>The Eyes</span></button>
+    <button class="card" style="--c:#e3b92a" data-a="#e3b92a"><img src="img/poster-9.webp" alt="Art poster in yellow with the Mona Lisa" loading="lazy" decoding="async"><span>Art</span></button>
+    <button class="card" style="--c:#5fd47f" data-a="#5fd47f"><img src="img/poster-10.webp" alt="Billie Eilish Hit Me Hard and Soft tracklist poster in green" loading="lazy" decoding="async"><span>Billie Eilish</span></button>
+    <button class="card" style="--c:#c98a1c" data-a="#d99a22"><img src="img/poster-11.webp" alt="Bruno Mars poster in gold" loading="lazy" decoding="async"><span>Bruno Mars</span></button>
   </div>
 </div></section>
 
@@ -364,30 +393,43 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <a href="https://linkedin.com/in/AndrewLazo" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">linkedin.com/in/AndrewLazo</span></a>
   </div>
 </div></section>
+</main>
 
 <footer><div class="wrap"><span>© 2026 Mark Andrew C. Lazo</span><span>Backend · Video · Design</span></div></footer>
 
-<div id="lb" role="dialog" aria-label="Poster viewer"><button class="close" aria-label="Close">×</button><img alt=""></div>
-<div id="vlb" role="dialog" aria-label="Video player"><button class="close" aria-label="Close">×</button><div class="vbox"><video controls playsinline></video></div></div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Poster viewer"><button class="close" aria-label="Close">×</button><img alt=""></div>
+<div id="vlb" role="dialog" aria-modal="true" aria-label="Video player"><button class="close" aria-label="Close">×</button><div class="vbox"><video controls playsinline></video></div></div>
 
 <script>
 (function(){
   var doc=document.documentElement, reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* lightboxes — focus moves into the dialog on open and returns to the trigger on close */
+  var lb=document.getElementById('lb'), lbi=lb.querySelector('img'), work=document.getElementById('work'),
+      vlb=document.getElementById('vlb'), vv=vlb.querySelector('video'), lastFocus=null;
+  function openBox(box){
+    lastFocus=document.activeElement;
+    box.classList.add('on');
+    var c=box.querySelector('.close'); if(c)c.focus();
+  }
+  function closeBox(box){
+    box.classList.remove('on');
+    if(lastFocus&&lastFocus.focus){lastFocus.focus(); lastFocus=null;}
+  }
+  function openLightbox(){return lb.classList.contains('on')||vlb.classList.contains('on');}
+
   /* poster lightbox — accent swap is scoped to the posters section so the rest of the site keeps its gold */
-  var lb=document.getElementById('lb'), lbi=lb.querySelector('img'), work=document.getElementById('work');
   document.querySelectorAll('.card').forEach(function(c){
     var set=function(){work.style.setProperty('--accent',c.dataset.a)};
     c.addEventListener('mouseenter',set); c.addEventListener('focus',set);
     c.addEventListener('click',function(){
       var i=c.querySelector('img'); lbi.src=i.src; lbi.alt=i.alt;
-      lb.style.setProperty('--c',c.dataset.a); lb.classList.add('on');
+      lb.style.setProperty('--c',c.dataset.a); openBox(lb);
     });
   });
-  lb.addEventListener('click',function(){lb.classList.remove('on')});
+  lb.addEventListener('click',function(){closeBox(lb)});
 
   /* video lightbox + hover preview */
-  var vlb=document.getElementById('vlb'), vv=vlb.querySelector('video');
   document.querySelectorAll('.vcard').forEach(function(card){
     var prev=card.querySelector('video');
     if(!reduced){
@@ -396,14 +438,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     }
     card.addEventListener('click',function(){
       prev.pause();
-      vv.src=card.dataset.src; vlb.classList.add('on');
+      vv.src=card.dataset.src; openBox(vlb);
       var p=vv.play(); if(p&&p.catch)p.catch(function(){});
     });
   });
-  function closeV(){vlb.classList.remove('on'); vv.pause(); vv.removeAttribute('src'); vv.load();}
+  function closeV(){vv.pause(); vv.removeAttribute('src'); vv.load(); closeBox(vlb);}
   vlb.addEventListener('click',function(e){if(e.target===vlb||e.target.classList.contains('close'))closeV();});
   document.addEventListener('keydown',function(e){
-    if(e.key==='Escape'){lb.classList.remove('on'); closeV();}
+    if(e.key==='Escape'){
+      if(lb.classList.contains('on'))closeBox(lb);
+      if(vlb.classList.contains('on'))closeV();
+    }
+    /* keep Tab inside whichever dialog is open */
+    if(e.key==='Tab'&&openLightbox()){
+      var box=vlb.classList.contains('on')?vlb:lb;
+      var f=box.querySelectorAll('button,video,[href],input,select,textarea');
+      if(!f.length)return;
+      var first=f[0], last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault(); last.focus();}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault(); first.focus();}
+      else if(!box.contains(document.activeElement)){e.preventDefault(); first.focus();}
+    }
   });
 
   /* reveal on scroll */
