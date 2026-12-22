@@ -73,7 +73,7 @@ $pending = New-Object System.Collections.ArrayList
 Write-Host "Serving $root at http://localhost:$port/"
 while($listener.IsListening){
   try { $ctx = $listener.GetContext() } catch { break }
-  foreach($i in @($pending.Count-1..0)){
+  for($i=$pending.Count-1; $i-ge 0; $i--){
     if($pending[$i].AsyncHandle.IsCompleted){ $pending.RemoveAt($i) }
   }
   $ps = [powershell]::Create().AddScript($handler).AddArgument($root).AddArgument($mime).AddArgument($ctx)
